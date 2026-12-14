@@ -1104,5 +1104,18 @@
             <itunes:duration>1908</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
+        <item>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:season>2</itunes:season>
+            <itunes:episode>29</itunes:episode>
+            <title>F(I)RED? Vasseur Departs Ferrari!</title>
+            <description><![CDATA[Ferrari kicks off the offseason in stunning fashion as Fred Vasseur departs the team!<br /><br />What does this mean for the future of Ferrari? Who will replace him? Can Ferrari shake off their political gremlins? Let us know by tagging us on our socials who is your pick for the top job at Ferrari! - <a href="https://www.instagram.com/podontheapex/">Instagram</a>, <a href="https://www.tiktok.com/@podontheapex">TikTok</a>, <a href="https://x.com/podontheapex">X (Twitter)</a>, <a href="https://www.threads.com/@podontheapex">Threads</a>, and <a href="https://www.facebook.com/podontheapex">Facebook</a>.<br /><br />Don't forget to leave us a 5-star review and help more F1 fans find #PodOnTheApex!]]></description>
+            <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-12-14.mp3" type="audio/mpeg" length="70454989"/>
+            <guid isPermaLink="false">3ACDD71D-3CA6-41DA-8720-A28F4F941344</guid>
+            <link>https://www.podontheapex.com/episodes/vasseur-departs-ferrari</link>
+            <pubDate>Mon, 14 Dec 2026 21:45:00 +0530</pubDate>
+            <itunes:duration>1761</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+        </item>
     </channel>
 </rss>
