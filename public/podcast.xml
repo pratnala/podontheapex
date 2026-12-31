@@ -1195,5 +1195,19 @@
             <itunes:duration>1761</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
+        <item>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:season>2</itunes:season>
+            <itunes:episode>30</itunes:episode>
+            <title>The TRAGEDY of George Russell!</title>
+            <description><![CDATA[148 points behind. P3 in the championship. Was George Russell unlucky? Or was this a skill issue? Let us know by tagging us on our socials what you think! - <a href="https://www.instagram.com/podontheapex/">Instagram</a>, <a href="https://www.tiktok.com/@podontheapex">TikTok</a>, <a href="https://x.com/podontheapex">X (Twitter)</a>, <a href="https://www.threads.com/@podontheapex">Threads</a>, and <a href="https://www.facebook.com/podontheapex">Facebook</a>.<br /><br />Don't forget to leave us a 5-star review and help more F1 fans find #PodOnTheApex!]]></description>
+            <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-12-13.mp3" type="audio/mpeg" length="54969421"/>
+            <guid isPermaLink="false">F530F60F-C751-458E-99CA-446B8ECE924D</guid>
+            <link>https://www.podontheapex.com/episodes/george-russell-2026</link>
+            <pubDate>Thu, 31 Dec 2026 22:04:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 13 Dec 2026 20:35:00 +0530</pota:recordingDate>
+            <itunes:duration>1373</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+        </item>
     </channel>
 </rss>
