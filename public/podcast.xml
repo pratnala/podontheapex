@@ -2,7 +2,8 @@
 <rss version="2.0"
     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
     xmlns:content="http://purl.org/rss/1.0/modules/content/"
-    xmlns:atom="http://www.w3.org/2005/Atom">
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:pota="https://www.podontheapex.com/ns">
     <channel>
         <title>Pod on the Apex</title>
         <link>https://www.podontheapex.com</link>
@@ -31,7 +32,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-02-13.mp3" type="audio/mpeg" length="72394442"/>
             <guid isPermaLink="false">88A7D53C-BD0A-44A9-AC65-C1F853F2780D</guid>
             <link>https://www.podontheapex.com/episodes/welcome-to-pod-on-the-apex</link>
-            <pubDate>Thu, 13 Feb 2025 22:00:00 +0530</pubDate>
+            <pubDate>Thu, 13 Feb 2025 23:48:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 13 Feb 2025 22:07:00 +0530</pota:recordingDate>
             <itunes:duration>2262</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -46,7 +48,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-02-24.mp3" type="audio/mpeg" length="118328006"/>
             <guid isPermaLink="false">5B918816-CF44-4002-9303-E27D27DF4EC0</guid>
             <link>https://www.podontheapex.com/episodes/ranking-the-2025-f1-liveries</link>
-            <pubDate>Mon, 24 Feb 2025 22:00:00 +0530</pubDate>
+            <pubDate>Tue, 25 Feb 2025 00:37:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 24 Feb 2025 22:06:00 +0530</pota:recordingDate>
             <itunes:duration>2957</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -61,7 +64,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-02-28.mp3" type="audio/mpeg" length="92549123"/>
             <guid isPermaLink="false">F132D97B-57A8-468D-B8FC-337357980A6A</guid>
             <link>https://www.podontheapex.com/episodes/2025-season-predictions-part-1</link>
-            <pubDate>Fri, 28 Feb 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sat, 01 Mar 2025 02:12:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 28 Feb 2025 23:14:00 +0530</pota:recordingDate>
             <itunes:duration>2313</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -76,7 +80,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-03-01.mp3" type="audio/mpeg" length="109583113"/>
             <guid isPermaLink="false">DE842B4D-487D-4EF3-8DAC-5D0225D8F1F7</guid>
             <link>https://www.podontheapex.com/episodes/2025-season-predictions-part-2</link>
-            <pubDate>Sat, 01 Mar 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sun, 02 Mar 2025 00:50:00 +0530</pubDate>
+            <pota:recordingDate>Sat, 01 Mar 2025 23:10:00 +0530</pota:recordingDate>
             <itunes:duration>2739</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -91,7 +96,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-03-07.mp3" type="audio/mpeg" length="99299842"/>
             <guid isPermaLink="false">9666210F-0654-49BE-9B20-7BC169F22778</guid>
             <link>https://www.podontheapex.com/episodes/2025-testing-retrospective</link>
-            <pubDate>Fri, 07 Mar 2025 23:30:00 +0530</pubDate>
+            <pubDate>Mon, 10 Mar 2025 20:28:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 07 Mar 2025 23:34:00 +0530</pota:recordingDate>
             <itunes:duration>2482</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -106,7 +112,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-03-14.mp3" type="audio/mpeg" length="77702724"/>
             <guid isPermaLink="false">4CDEF1D3-1511-4F81-81D8-60E8837B8345</guid>
             <link>https://www.podontheapex.com/episodes/2025-australian-gp-preview</link>
-            <pubDate>Fri, 14 Mar 2025 22:30:00 +0530</pubDate>
+            <pubDate>Sat, 15 Mar 2025 01:46:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 14 Mar 2025 22:36:00 +0530</pota:recordingDate>
             <itunes:duration>1942</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -121,7 +128,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-03-19.mp3" type="audio/mpeg" length="104102917"/>
             <guid isPermaLink="false">B3C976DC-0857-469A-B456-FCA5FFF987CE</guid>
             <link>https://www.podontheapex.com/episodes/2025-australian-gp-review</link>
-            <pubDate>Wed, 19 Mar 2025 22:30:00 +0530</pubDate>
+            <pubDate>Fri, 21 Mar 2025 01:47:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 19 Mar 2025 22:26:00 +0530</pota:recordingDate>
             <itunes:duration>2602</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -136,7 +144,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-03-28.mp3" type="audio/mpeg" length="123787389"/>
             <guid isPermaLink="false">9E94F358-E5A3-4CD5-8146-93C98C2ACC47</guid>
             <link>https://www.podontheapex.com/episodes/2025-chinese-gp-review</link>
-            <pubDate>Fri, 28 Mar 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sat, 29 Mar 2025 01:53:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 28 Mar 2025 23:18:00 +0530</pota:recordingDate>
             <itunes:duration>3094</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -151,7 +160,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-04-03.mp3" type="audio/mpeg" length="85017107"/>
             <guid isPermaLink="false">ECF3B912-BD86-4DD7-974F-3E7E3DF3E12B</guid>
             <link>https://www.podontheapex.com/episodes/2025-japanese-gp-preview</link>
-            <pubDate>Thu, 03 Apr 2025 23:00:00 +0530</pubDate>
+            <pubDate>Fri, 04 Apr 2025 18:36:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 03 Apr 2025 23:15:00 +0530</pota:recordingDate>
             <itunes:duration>2125</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -166,7 +176,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-04-09.mp3" type="audio/mpeg" length="108710751"/>
             <guid isPermaLink="false">6113A700-A36E-4710-A8ED-3800AE6EA167</guid>
             <link>https://www.podontheapex.com/episodes/2025-japanese-gp-review</link>
-            <pubDate>Wed, 09 Apr 2025 23:00:00 +0530</pubDate>
+            <pubDate>Thu, 10 Apr 2025 01:27:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 09 Apr 2025 23:01:00 +0530</pota:recordingDate>
             <itunes:duration>2717</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -181,7 +192,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-04-15.mp3" type="audio/mpeg" length="132312352"/>
             <guid isPermaLink="false">D1943AD3-E309-4FBF-AC6F-C0E8E714079C</guid>
             <link>https://www.podontheapex.com/episodes/2025-bahrain-gp-review</link>
-            <pubDate>Tue, 15 Apr 2025 22:00:00 +0530</pubDate>
+            <pubDate>Wed, 16 Apr 2025 02:00:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 15 Apr 2025 22:23:00 +0530</pota:recordingDate>
             <itunes:duration>3307</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -196,7 +208,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-04-23.mp3" type="audio/mpeg" length="81440033"/>
             <guid isPermaLink="false">54AE7E71-F43C-4BF4-8709-0CC118CA3DFB</guid>
             <link>https://www.podontheapex.com/episodes/2025-saudi-arabian-gp-review</link>
-            <pubDate>Wed, 23 Apr 2025 22:00:00 +0530</pubDate>
+            <pubDate>Fri, 25 Apr 2025 00:23:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 23 Apr 2025 22:14:00 +0530</pota:recordingDate>
             <itunes:duration>2035</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -211,7 +224,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-01.mp3" type="audio/mpeg" length="160842986"/>
             <guid isPermaLink="false">D5E1581E-EF52-4A6A-A80A-674685C86D26</guid>
             <link>https://www.podontheapex.com/episodes/2025-miami-gp-preview</link>
-            <pubDate>Thu, 01 May 2025 23:00:00 +0530</pubDate>
+            <pubDate>Fri, 02 May 2025 01:51:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 01 May 2025 22:56:00 +0530</pota:recordingDate>
             <itunes:duration>4020</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -226,7 +240,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-06.mp3" type="audio/mpeg" length="119029329"/>
             <guid isPermaLink="false">B586A304-4EA0-4FB2-9810-2B598F20705E</guid>
             <link>https://www.podontheapex.com/episodes/2025-miami-gp-review</link>
-            <pubDate>Tue, 06 May 2025 22:00:00 +0530</pubDate>
+            <pubDate>Wed, 07 May 2025 01:18:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 06 May 2025 22:16:00 +0530</pota:recordingDate>
             <itunes:duration>2975</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -241,7 +256,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-16.mp3" type="audio/mpeg" length="93229352"/>
             <guid isPermaLink="false">B2357E20-2C86-4D14-B305-E8586ABE760F</guid>
             <link>https://www.podontheapex.com/episodes/2025-emilia-romagna-gp-preview</link>
-            <pubDate>Fri, 16 May 2025 22:30:00 +0530</pubDate>
+            <pubDate>Sat, 17 May 2025 16:05:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 16 May 2025 22:27:00 +0530</pota:recordingDate>
             <itunes:duration>2330</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -256,7 +272,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-21.mp3" type="audio/mpeg" length="73517890"/>
             <guid isPermaLink="false">E2AF6CA3-12CA-4804-8BFA-4C05ABD9A792</guid>
             <link>https://www.podontheapex.com/episodes/2025-emilia-romagna-gp-review</link>
-            <pubDate>Wed, 21 May 2025 21:30:00 +0530</pubDate>
+            <pubDate>Thu, 22 May 2025 00:30:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 21 May 2025 21:31:00 +0530</pota:recordingDate>
             <itunes:duration>1837</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -271,7 +288,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-24.mp3" type="audio/mpeg" length="77293373"/>
             <guid isPermaLink="false">6CA7042D-4ED5-48B6-A351-38648229212B</guid>
             <link>https://www.podontheapex.com/episodes/2025-monaco-gp-preview</link>
-            <pubDate>Sat, 24 May 2025 15:00:00 +0530</pubDate>
+            <pubDate>Sat, 24 May 2025 18:27:00 +0530</pubDate>
+            <pota:recordingDate>Sat, 24 May 2025 15:07:00 +0530</pota:recordingDate>
             <itunes:duration>1932</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -286,7 +304,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-05-26.mp3" type="audio/mpeg" length="75546370"/>
             <guid isPermaLink="false">7A448B08-E493-45F0-AFF3-3A575E6D081D</guid>
             <link>https://www.podontheapex.com/episodes/2025-monaco-gp-review</link>
-            <pubDate>Mon, 26 May 2025 22:00:00 +0530</pubDate>
+            <pubDate>Mon, 26 May 2025 23:50:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 26 May 2025 22:03:00 +0530</pota:recordingDate>
             <itunes:duration>1888</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -301,7 +320,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-01.mp3" type="audio/mpeg" length="79427072"/>
             <guid isPermaLink="false">7EC527AF-46F5-423D-8816-FC339DF6C0F7</guid>
             <link>https://www.podontheapex.com/episodes/2025-austrian-gp-review</link>
-            <pubDate>Tue, 01 Jul 2025 22:30:00 +0530</pubDate>
+            <pubDate>Thu, 03 Jul 2025 00:25:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 01 Jul 2025 22:29:00 +0530</pota:recordingDate>
             <itunes:duration>1985</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -316,7 +336,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-04.mp3" type="audio/mpeg" length="107574270"/>
             <guid isPermaLink="false">43393FFB-4F3B-4040-9C72-B654DFCA8AAC</guid>
             <link>https://www.podontheapex.com/episodes/2025-british-gp-preview</link>
-            <pubDate>Fri, 04 Jul 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sat, 05 Jul 2025 01:13:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 04 Jul 2025 22:55:00 +0530</pota:recordingDate>
             <itunes:duration>2689</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -331,7 +352,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-08.mp3" type="audio/mpeg" length="93531971"/>
             <guid isPermaLink="false">57F71543-33C9-4DF5-8532-FF3C4C39AF70</guid>
             <link>https://www.podontheapex.com/episodes/2025-british-gp-review</link>
-            <pubDate>Tue, 08 Jul 2025 22:30:00 +0530</pubDate>
+            <pubDate>Wed, 09 Jul 2025 01:19:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 08 Jul 2025 22:41:00 +0530</pota:recordingDate>
             <itunes:duration>2337</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -346,7 +368,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-09.mp3" type="audio/mpeg" length="65088129"/>
             <guid isPermaLink="false">7E4B5066-D9E1-4755-981A-638556491B94</guid>
             <link>https://www.podontheapex.com/episodes/christian-horner-fired</link>
-            <pubDate>Wed, 09 Jul 2025 22:00:00 +0530</pubDate>
+            <pubDate>Thu, 10 Jul 2025 00:40:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 09 Jul 2025 22:12:00 +0530</pota:recordingDate>
             <itunes:duration>1626</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -361,7 +384,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-17.mp3" type="audio/mpeg" length="72833412"/>
             <guid isPermaLink="false">6CD4939C-D355-45BB-996E-CB5EC30F1E13</guid>
             <link>https://www.podontheapex.com/episodes/reviewing-the-f1-movie</link>
-            <pubDate>Thu, 17 Jul 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sat, 19 Jul 2025 22:48:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 17 Jul 2025 23:16:00 +0530</pota:recordingDate>
             <itunes:duration>1820</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -376,7 +400,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-25.mp3" type="audio/mpeg" length="126866048"/>
             <guid isPermaLink="false">2E3AE891-DDCF-4306-865A-C37A0EE15E9A</guid>
             <link>https://www.podontheapex.com/episodes/2025-belgian-gp-preview</link>
-            <pubDate>Fri, 25 Jul 2025 22:00:00 +0530</pubDate>
+            <pubDate>Sat, 26 Jul 2025 15:42:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 25 Jul 2025 22:13:00 +0530</pota:recordingDate>
             <itunes:duration>3171</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -391,7 +416,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-07-28.mp3" type="audio/mpeg" length="91043648"/>
             <guid isPermaLink="false">3F3D455D-5787-4080-B67B-8857F38D3A4C</guid>
             <link>https://www.podontheapex.com/episodes/2025-belgian-gp-review</link>
-            <pubDate>Mon, 28 Jul 2025 22:30:00 +0530</pubDate>
+            <pubDate>Tue, 29 Jul 2025 00:22:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 28 Jul 2025 22:23:00 +0530</pota:recordingDate>
             <itunes:duration>2275</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -406,7 +432,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-08-04.mp3" type="audio/mpeg" length="87175877"/>
             <guid isPermaLink="false">02C41BB7-6077-47D6-974B-544BB16F9F2B</guid>
             <link>https://www.podontheapex.com/episodes/2025-hungarian-gp-review</link>
-            <pubDate>Mon, 04 Aug 2025 23:00:00 +0530</pubDate>
+            <pubDate>Tue, 05 Aug 2025 23:28:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 04 Aug 2025 22:58:00 +0530</pota:recordingDate>
             <itunes:duration>2179</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -421,7 +448,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-08-20.mp3" type="audio/mpeg" length="39628732"/>
             <guid isPermaLink="false">C41A72F7-0A14-4B0C-8EAE-CE1FD249CBC1</guid>
             <link>https://www.podontheapex.com/episodes/are-we-unfair-on-lando-norris</link>
-            <pubDate>Wed, 20 Aug 2025 22:30:00 +0530</pubDate>
+            <pubDate>Fri, 22 Aug 2025 22:55:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 20 Aug 2025 22:37:00 +0530</pota:recordingDate>
             <itunes:duration>990</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -436,7 +464,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-08-26.mp3" type="audio/mpeg" length="43105088"/>
             <guid isPermaLink="false">1CA5E58B-F652-4CB8-8D79-96D1C7E570F1</guid>
             <link>https://www.podontheapex.com/episodes/cadillac-is-ready</link>
-            <pubDate>Tue, 26 Aug 2025 22:00:00 +0530</pubDate>
+            <pubDate>Wed, 27 Aug 2025 00:30:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 26 Aug 2025 22:01:00 +0530</pota:recordingDate>
             <itunes:duration>1077</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -451,7 +480,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-08-29.mp3" type="audio/mpeg" length="33534076"/>
             <guid isPermaLink="false">B4717247-5FFF-409B-8B69-6C79CC319167</guid>
             <link>https://www.podontheapex.com/episodes/2025-dutch-gp-preview</link>
-            <pubDate>Fri, 29 Aug 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sat, 30 Aug 2025 18:28:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 29 Aug 2025 22:58:00 +0530</pota:recordingDate>
             <itunes:duration>838</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -466,7 +496,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-09-03.mp3" type="audio/mpeg" length="128005568"/>
             <guid isPermaLink="false">9066918D-8BCE-4208-8980-8B08B977BE57</guid>
             <link>https://www.podontheapex.com/episodes/2025-dutch-gp-review</link>
-            <pubDate>Wed, 03 Sep 2025 22:00:00 +0530</pubDate>
+            <pubDate>Thu, 04 Sep 2025 01:12:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 03 Sep 2025 22:03:00 +0530</pota:recordingDate>
             <itunes:duration>3199</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -481,7 +512,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-09-10.mp3" type="audio/mpeg" length="74417412"/>
             <guid isPermaLink="false">1CBDE946-5E92-4809-8E5D-78536BBB15EE</guid>
             <link>https://www.podontheapex.com/episodes/2025-italian-gp-review</link>
-            <pubDate>Wed, 10 Sep 2025 22:30:00 +0530</pubDate>
+            <pubDate>Thu, 11 Sep 2025 01:34:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 10 Sep 2025 22:35:00 +0530</pota:recordingDate>
             <itunes:duration>1860</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -496,7 +528,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-09-24.mp3" type="audio/mpeg" length="99362047"/>
             <guid isPermaLink="false">9D548885-990A-47FF-97FE-89A428613917</guid>
             <link>https://www.podontheapex.com/episodes/2025-azerbaijan-gp-review</link>
-            <pubDate>Wed, 24 Sep 2025 22:45:00 +0530</pubDate>
+            <pubDate>Thu, 25 Sep 2025 01:50:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 24 Sep 2025 22:49:00 +0530</pota:recordingDate>
             <itunes:duration>2483</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -511,7 +544,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-09-30.mp3" type="audio/mpeg" length="83899299"/>
             <guid isPermaLink="false">0BDCCCDB-5627-4A04-8B74-681BF31014B0</guid>
             <link>https://www.podontheapex.com/episodes/2025-singapore-gp-preview</link>
-            <pubDate>Tue, 30 Sep 2025 22:30:00 +0530</pubDate>
+            <pubDate>Wed, 01 Oct 2025 00:34:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 30 Sep 2025 22:39:00 +0530</pota:recordingDate>
             <itunes:duration>2097</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -526,7 +560,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-10-05.mp3" type="audio/mpeg" length="68646817"/>
             <guid isPermaLink="false">B57462F3-51A0-4714-94C5-39C8D66DE33E</guid>
             <link>https://www.podontheapex.com/episodes/2025-singapore-gp-review</link>
-            <pubDate>Sun, 05 Oct 2025 21:15:00 +0530</pubDate>
+            <pubDate>Sun, 05 Oct 2025 22:35:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 05 Oct 2025 21:21:00 +0530</pota:recordingDate>
             <itunes:duration>1715</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -541,7 +576,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-10-14.mp3" type="audio/mpeg" length="86674656"/>
             <guid isPermaLink="false">A710FD46-FCE5-4124-8AC3-BF132527FE46</guid>
             <link>https://www.podontheapex.com/episodes/2025-united-states-gp-preview</link>
-            <pubDate>Tue, 14 Oct 2025 22:30:00 +0530</pubDate>
+            <pubDate>Fri, 17 Oct 2025 23:35:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 14 Oct 2025 22:43:00 +0530</pota:recordingDate>
             <itunes:duration>2166</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -556,7 +592,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-10-21.mp3" type="audio/mpeg" length="98469802"/>
             <guid isPermaLink="false">D4202DBF-7DC5-41A3-BFCC-64A664276D19</guid>
             <link>https://www.podontheapex.com/episodes/2025-united-states-gp-review</link>
-            <pubDate>Tue, 21 Oct 2025 23:00:00 +0530</pubDate>
+            <pubDate>Wed, 22 Oct 2025 00:44:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 21 Oct 2025 22:59:00 +0530</pota:recordingDate>
             <itunes:duration>2461</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -571,7 +608,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-10-24.mp3" type="audio/mpeg" length="63288097"/>
             <guid isPermaLink="false">FCFC1161-2ECA-407B-8D1B-A04B89A91F29</guid>
             <link>https://www.podontheapex.com/episodes/2025-mexico-city-gp-preview</link>
-            <pubDate>Fri, 24 Oct 2025 11:15:00 +0530</pubDate>
+            <pubDate>Fri, 24 Oct 2025 19:20:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 24 Oct 2025 11:19:00 +0530</pota:recordingDate>
             <itunes:duration>1581</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -586,7 +624,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-10-28.mp3" type="audio/mpeg" length="83711139"/>
             <guid isPermaLink="false">10E132D6-FAB6-4B92-B2EE-27258EA497F5</guid>
             <link>https://www.podontheapex.com/episodes/2025-mexico-city-gp-review</link>
-            <pubDate>Tue, 28 Oct 2025 21:00:00 +0530</pubDate>
+            <pubDate>Wed, 29 Oct 2025 00:23:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 28 Oct 2025 21:11:00 +0530</pota:recordingDate>
             <itunes:duration>2092</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -601,7 +640,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-11-06.mp3" type="audio/mpeg" length="95255136"/>
             <guid isPermaLink="false">A909C155-965E-4AD2-A5B9-112E06381628</guid>
             <link>https://www.podontheapex.com/episodes/2025-sao-paulo-gp-preview</link>
-            <pubDate>Thu, 06 Nov 2025 22:00:00 +0530</pubDate>
+            <pubDate>Fri, 07 Nov 2025 00:34:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 06 Nov 2025 22:11:00 +0530</pota:recordingDate>
             <itunes:duration>2381</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -616,7 +656,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-11-10.mp3" type="audio/mpeg" length="135886179"/>
             <guid isPermaLink="false">7C875258-CD72-406B-9EB4-A931EF89870B</guid>
             <link>https://www.podontheapex.com/episodes/2025-sao-paulo-gp-review</link>
-            <pubDate>Mon, 10 Nov 2025 22:00:00 +0530</pubDate>
+            <pubDate>Tue, 11 Nov 2025 22:58:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 10 Nov 2025 22:16:00 +0530</pota:recordingDate>
             <itunes:duration>3396</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -631,7 +672,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-11-18.mp3" type="audio/mpeg" length="78859297"/>
             <guid isPermaLink="false">7D8461CE-7710-457D-8D3B-E5F00D76B9AD</guid>
             <link>https://www.podontheapex.com/episodes/2025-las-vegas-gp-preview</link>
-            <pubDate>Tue, 18 Nov 2025 23:00:00 +0530</pubDate>
+            <pubDate>Wed, 19 Nov 2025 00:30:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 18 Nov 2025 22:54:00 +0530</pota:recordingDate>
             <itunes:duration>1971</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -646,7 +688,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-11-23.mp3" type="audio/mpeg" length="89150735"/>
             <guid isPermaLink="false">A0369F6B-F615-4E5E-8AA6-C6627BC098C7</guid>
             <link>https://www.podontheapex.com/episodes/2025-las-vegas-gp-review</link>
-            <pubDate>Sun, 23 Nov 2025 15:45:00 +0530</pubDate>
+            <pubDate>Sun, 23 Nov 2025 20:57:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 23 Nov 2025 15:50:00 +0530</pota:recordingDate>
             <itunes:duration>2228</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -661,7 +704,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-11-27.mp3" type="audio/mpeg" length="120149135"/>
             <guid isPermaLink="false">93CCFF08-E2CF-4391-8EFC-BEDCFDEECB1A</guid>
             <link>https://www.podontheapex.com/episodes/2025-qatar-gp-preview</link>
-            <pubDate>Thu, 27 Nov 2025 22:15:00 +0530</pubDate>
+            <pubDate>Fri, 28 Nov 2025 00:58:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 27 Nov 2025 22:24:00 +0530</pota:recordingDate>
             <itunes:duration>3003</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -676,7 +720,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-12-02.mp3" type="audio/mpeg" length="92534735"/>
             <guid isPermaLink="false">09C01A44-049B-45BF-92D1-45DC7B16A9E0</guid>
             <link>https://www.podontheapex.com/episodes/2025-qatar-gp-review</link>
-            <pubDate>Tue, 02 Dec 2025 22:00:00 +0530</pubDate>
+            <pubDate>Wed, 03 Dec 2025 02:02:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 02 Dec 2025 21:56:00 +0530</pota:recordingDate>
             <itunes:duration>2313</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -691,7 +736,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-12-05.mp3" type="audio/mpeg" length="131259163"/>
             <guid isPermaLink="false">37D1B9F9-9888-4ADA-8FCC-E07AD28B9A32</guid>
             <link>https://www.podontheapex.com/episodes/2025-abu-dhabi-gp-preview</link>
-            <pubDate>Fri, 05 Dec 2025 22:30:00 +0530</pubDate>
+            <pubDate>Sat, 06 Dec 2025 01:51:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 05 Dec 2025 22:39:00 +0530</pota:recordingDate>
             <itunes:duration>3281</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -706,7 +752,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-12-07.mp3" type="audio/mpeg" length="69437691"/>
             <guid isPermaLink="false">0DDF97FF-DFC1-4384-8521-293DDE2304F6</guid>
             <link>https://www.podontheapex.com/episodes/2025-abu-dhabi-gp-review</link>
-            <pubDate>Sun, 07 Dec 2025 22:30:00 +0530</pubDate>
+            <pubDate>Mon, 08 Dec 2025 01:43:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 07 Dec 2025 22:37:00 +0530</pota:recordingDate>
             <itunes:duration>1735</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -721,7 +768,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2025-12-25.mp3" type="audio/mpeg" length="177177708"/>
             <guid isPermaLink="false">B176EAB4-2C99-462D-8A21-41484B9206A5</guid>
             <link>https://www.podontheapex.com/episodes/2025-season-review</link>
-            <pubDate>Thu, 25 Dec 2025 23:00:00 +0530</pubDate>
+            <pubDate>Sun, 28 Dec 2025 22:09:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 25 Dec 2025 22:55:00 +0530</pota:recordingDate>
             <itunes:duration>4429</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -736,7 +784,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-01-02.mp3" type="audio/mpeg" length="171289473"/>
             <guid isPermaLink="false">EA7EBED9-87DB-44E9-872B-7673E27931BC</guid>
             <link>https://www.podontheapex.com/episodes/2025-post-mortem</link>
-            <pubDate>Fri, 02 Jan 2026 22:00:00 +0530</pubDate>
+            <pubDate>Sat, 03 Jan 2026 20:22:00 +0530</pubDate>
+            <pota:recordingDate>Fri, 02 Jan 2026 22:22:00 +0530</pota:recordingDate>
             <itunes:duration>4281</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -749,7 +798,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-01-19.mp3" type="audio/mpeg" length="78665619"/>
             <guid isPermaLink="false">80B74213-5715-4C45-A62A-09899291B923</guid>
             <link>https://www.podontheapex.com/episodes/whats-new-in-2026</link>
-            <pubDate>Mon, 19 Jan 2026 23:30:00 +0530</pubDate>
+            <pubDate>Wed, 21 Jan 2026 00:06:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 19 Jan 2026 23:37:00 +0530</pota:recordingDate>
             <itunes:duration>1966</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -762,7 +812,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-02-02.mp3" type="audio/mpeg" length="80866896"/>
             <guid isPermaLink="false">1C0C8BB3-5A6C-48DB-8394-B469D18296A9</guid>
             <link>https://www.podontheapex.com/episodes/2026-season-predictions</link>
-            <pubDate>Mon, 02 Feb 2026 20:45:00 +0530</pubDate>
+            <pubDate>Sun, 08 Feb 2026 09:00:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 02 Feb 2026 20:52:00 +0530</pota:recordingDate>
             <itunes:duration>2021</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -775,7 +826,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-02-25.mp3" type="audio/mpeg" length="113722895"/>
             <guid isPermaLink="false">6F3D98AC-8E50-41BF-B9C1-BCC8E23F5F88</guid>
             <link>https://www.podontheapex.com/episodes/2026-pecking-order</link>
-            <pubDate>Wed, 25 Feb 2026 22:30:00 +0530</pubDate>
+            <pubDate>Sun, 01 Mar 2026 21:56:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 25 Feb 2026 22:35:00 +0530</pota:recordingDate>
             <itunes:duration>2842</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -788,7 +840,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-03-05.mp3" type="audio/mpeg" length="66571536"/>
             <guid isPermaLink="false">79203AD1-F43A-4BA1-AFC3-6E84E85C70E0</guid>
             <link>https://www.podontheapex.com/episodes/2026-australian-gp-predictions</link>
-            <pubDate>Thu, 05 Mar 2026 23:15:00 +0530</pubDate>
+            <pubDate>Fri, 06 Mar 2026 01:25:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 05 Mar 2026 23:21:00 +0530</pota:recordingDate>
             <itunes:duration>1663</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -801,7 +854,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-03-09.mp3" type="audio/mpeg" length="74020174"/>
             <guid isPermaLink="false">A70DBE45-F089-4183-A530-720BA3210C2A</guid>
             <link>https://www.podontheapex.com/episodes/2026-australian-gp-review</link>
-            <pubDate>Mon, 09 Mar 2026 23:00:00 +0530</pubDate>
+            <pubDate>Wed, 11 Mar 2026 01:09:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 09 Mar 2026 23:02:00 +0530</pota:recordingDate>
             <itunes:duration>1850</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -814,7 +868,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-03-11.mp3" type="audio/mpeg" length="87750095"/>
             <guid isPermaLink="false">007FA27D-4FF9-4CFB-84B6-48B8D037C5AB</guid>
             <link>https://www.podontheapex.com/episodes/2026-chinese-gp-predictions</link>
-            <pubDate>Wed, 11 Mar 2026 22:30:00 +0530</pubDate>
+            <pubDate>Thu, 12 Mar 2026 23:35:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 11 Mar 2026 22:41:00 +0530</pota:recordingDate>
             <itunes:duration>2193</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -827,7 +882,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-03-17.mp3" type="audio/mpeg" length="91775313"/>
             <guid isPermaLink="false">6B4E865E-8466-43C5-A012-48979508A733</guid>
             <link>https://www.podontheapex.com/episodes/2026-chinese-gp-review</link>
-            <pubDate>Tue, 17 Mar 2026 22:15:00 +0530</pubDate>
+            <pubDate>Fri, 20 Mar 2026 01:04:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 17 Mar 2026 22:26:00 +0530</pota:recordingDate>
             <itunes:duration>2294</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -840,7 +896,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-05-04.mp3" type="audio/mpeg" length="84333824"/>
             <guid isPermaLink="false">D6E6D540-6BF4-4731-81EE-AED4F1CBD5CB</guid>
             <link>https://www.podontheapex.com/episodes/2026-miami-gp-review</link>
-            <pubDate>Mon, 04 May 2026 22:15:00 +0530</pubDate>
+            <pubDate>Wed, 06 May 2026 00:39:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 04 May 2026 22:21:00 +0530</pota:recordingDate>
             <itunes:duration>2107</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -853,7 +910,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-05-21.mp3" type="audio/mpeg" length="62096880"/>
             <guid isPermaLink="false">9FABB2B1-CD29-4423-A1F4-FA65508747EE</guid>
             <link>https://www.podontheapex.com/episodes/2026-canadian-gp-predictions</link>
-            <pubDate>Thu, 21 May 2026 21:45:00 +0530</pubDate>
+            <pubDate>Fri, 22 May 2026 23:14:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 21 May 2026 21:56:00 +0530</pota:recordingDate>
             <itunes:duration>1552</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -866,7 +924,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-05-25.mp3" type="audio/mpeg" length="83134419"/>
             <guid isPermaLink="false">F156085F-E2C1-40E2-9C8C-54A921E18F53</guid>
             <link>https://www.podontheapex.com/episodes/2026-canadian-gp-review</link>
-            <pubDate>Mon, 25 May 2026 19:30:00 +0530</pubDate>
+            <pubDate>Mon, 25 May 2026 23:43:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 25 May 2026 19:47:00 +0530</pota:recordingDate>
             <itunes:duration>2078</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -879,7 +938,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-05-31.mp3" type="audio/mpeg" length="39467415"/>
             <guid isPermaLink="false">00481B3B-14FB-4AF1-AF4D-856EDF2F29E3</guid>
             <link>https://www.podontheapex.com/episodes/superclipping-explained</link>
-            <pubDate>Sun, 31 May 2026 16:30:00 +0530</pubDate>
+            <pubDate>Mon, 01 Jun 2026 19:36:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 31 May 2026 16:51:00 +0530</pota:recordingDate>
             <itunes:duration>986</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -892,7 +952,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-06-03.mp3" type="audio/mpeg" length="47693048"/>
             <guid isPermaLink="false">ED4C417E-0396-482F-B37A-CC86F8A924DC</guid>
             <link>https://www.podontheapex.com/episodes/2026-monaco-gp-predictions</link>
-            <pubDate>Wed, 03 Jun 2026 22:30:00 +0530</pubDate>
+            <pubDate>Thu, 04 Jun 2026 21:49:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 03 Jun 2026 22:36:00 +0530</pota:recordingDate>
             <itunes:duration>1192</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -905,7 +966,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-06-21.mp3" type="audio/mpeg" length="66675219"/>
             <guid isPermaLink="false">C22CAA1A-54C7-4A6B-85DC-3A6FE4AAB674</guid>
             <link>https://www.podontheapex.com/episodes/2026-barcelona-catalunya-gp-review</link>
-            <pubDate>Sun, 21 Jun 2026 22:15:00 +0530</pubDate>
+            <pubDate>Tue, 23 Jun 2026 00:34:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 21 Jun 2026 22:17:00 +0530</pota:recordingDate>
             <itunes:duration>1666</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -918,7 +980,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-06-24.mp3" type="audio/mpeg" length="51192339"/>
             <guid isPermaLink="false">A557DDA5-5E65-4DE4-BA3D-A9DBB02408FA</guid>
             <link>https://www.podontheapex.com/episodes/2026-austrian-gp-predictions</link>
-            <pubDate>Wed, 24 Jun 2026 21:30:00 +0530</pubDate>
+            <pubDate>Thu, 25 Jun 2026 00:07:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 24 Jun 2026 21:38:00 +0530</pota:recordingDate>
             <itunes:duration>1279</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -931,7 +994,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-06-28.mp3" type="audio/mpeg" length="81559062"/>
             <guid isPermaLink="false">C82B62A8-4C18-400C-BF15-57AECC85C464</guid>
             <link>https://www.podontheapex.com/episodes/2026-austrian-gp-review</link>
-            <pubDate>Sun, 28 Jun 2026 22:15:00 +0530</pubDate>
+            <pubDate>Mon, 29 Jun 2026 00:52:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 28 Jun 2026 22:17:00 +0530</pota:recordingDate>
             <itunes:duration>2038</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -944,7 +1008,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-07-02.mp3" type="audio/mpeg" length="68652066"/>
             <guid isPermaLink="false">5832C929-8246-4CF3-879B-3F3F92EFA0DE</guid>
             <link>https://www.podontheapex.com/episodes/2026-british-gp-predictions</link>
-            <pubDate>Thu, 02 Jul 2026 23:00:00 +0530</pubDate>
+            <pubDate>Fri, 03 Jul 2026 21:39:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 02 Jul 2026 23:01:00 +0530</pota:recordingDate>
             <itunes:duration>1715</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -957,7 +1022,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-07-08.mp3" type="audio/mpeg" length="82688490"/>
             <guid isPermaLink="false">767EBFED-16B9-481A-ACAB-8BEB767F0094</guid>
             <link>https://www.podontheapex.com/episodes/2026-british-gp-review</link>
-            <pubDate>Wed, 08 Jul 2026 18:00:00 +0530</pubDate>
+            <pubDate>Thu, 09 Jul 2026 01:38:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 08 Jul 2026 18:22:00 +0530</pota:recordingDate>
             <itunes:duration>2066</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -970,7 +1036,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-07-13.mp3" type="audio/mpeg" length="43301591"/>
             <guid isPermaLink="false">0B7327D5-F466-4B09-B740-3D5F6A8601EA</guid>
             <link>https://www.podontheapex.com/episodes/2026-belgian-gp-predictions</link>
-            <pubDate>Mon, 13 Jul 2026 21:00:00 +0530</pubDate>
+            <pubDate>Tue, 14 Jul 2026 23:52:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 13 Jul 2026 21:13:00 +0530</pota:recordingDate>
             <itunes:duration>1082</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -983,7 +1050,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-07-20.mp3" type="audio/mpeg" length="86046572"/>
             <guid isPermaLink="false">FD5A5F70-F5CC-4EF2-BD8C-44C47DFB8AC2</guid>
             <link>https://www.podontheapex.com/episodes/2026-belgian-gp-review</link>
-            <pubDate>Mon, 20 Jul 2026 22:00:00 +0530</pubDate>
+            <pubDate>Tue, 21 Jul 2026 00:54:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 20 Jul 2026 21:59:00 +0530</pota:recordingDate>
             <itunes:duration>2150</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -996,7 +1064,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-07-23.mp3" type="audio/mpeg" length="72792810"/>
             <guid isPermaLink="false">3AE2C373-AC82-40C8-BA50-B7C4A2FBA937</guid>
             <link>https://www.podontheapex.com/episodes/2026-hungarian-gp-predictions</link>
-            <pubDate>Thu, 23 Jul 2026 22:30:00 +0530</pubDate>
+            <pubDate>Sat, 25 Jul 2026 00:54:00 +0530</pubDate>
+            <pota:recordingDate>Thu, 23 Jul 2026 22:37:00 +0530</pota:recordingDate>
             <itunes:duration>1819</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1009,7 +1078,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-08-03.mp3" type="audio/mpeg" length="94335859"/>
             <guid isPermaLink="false">8C4E5077-430A-41F5-8495-D91435639CD7</guid>
             <link>https://www.podontheapex.com/episodes/2026-summer-break-review</link>
-            <pubDate>Mon, 03 Aug 2026 22:30:00 +0530</pubDate>
+            <pubDate>Tue, 04 Aug 2026 23:15:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 03 Aug 2026 22:34:00 +0530</pota:recordingDate>
             <itunes:duration>2358</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1022,7 +1092,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-09-22-01.mp3" type="audio/mpeg" length="74120951"/>
             <guid isPermaLink="false">2036A208-3928-42FF-852A-097516A56B14</guid>
             <link>https://www.podontheapex.com/episodes/2026-azerbaijan-gp-predictions</link>
-            <pubDate>Tue, 22 Sep 2026 20:30:00 +0530</pubDate>
+            <pubDate>Wed, 23 Sep 2026 00:14:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 22 Sep 2026 20:38:00 +0530</pota:recordingDate>
             <itunes:duration>1852</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1035,7 +1106,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-09-22-02.mp3" type="audio/mpeg" length="42629113"/>
             <guid isPermaLink="false">5D8290F1-5E38-44F3-859C-F58F455139D5</guid>
             <link>https://www.podontheapex.com/episodes/attending-the-2026-italian-gp-live</link>
-            <pubDate>Tue, 22 Sep 2026 21:00:00 +0530</pubDate>
+            <pubDate>Fri, 25 Sep 2026 19:21:00 +0530</pubDate>
+            <pota:recordingDate>Tue, 22 Sep 2026 21:12:00 +0530</pota:recordingDate>
             <itunes:duration>1065</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1048,7 +1120,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-09-27.mp3" type="audio/mpeg" length="14327201"/>
             <guid isPermaLink="false">11E2F3B7-4C9F-4F55-A94B-6467BE779483</guid>
             <link>https://www.podontheapex.com/episodes/cycling-to-every-f1-circuit</link>
-            <pubDate>Sun, 27 Sep 2026 17:00:00 +0530</pubDate>
+            <pubDate>Mon, 28 Sep 2026 21:26:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 27 Sep 2026 17:00:00 +0530</pota:recordingDate>
             <itunes:duration>357</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1061,7 +1134,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-09-28.mp3" type="audio/mpeg" length="63091219"/>
             <guid isPermaLink="false">B4714D4F-4DA9-4DB9-9C74-2222CC5A7D05</guid>
             <link>https://www.podontheapex.com/episodes/2026-azerbaijan-gp-review</link>
-            <pubDate>Mon, 28 Sep 2026 22:15:00 +0530</pubDate>
+            <pubDate>Wed, 30 Sep 2026 00:17:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 28 Sep 2026 22:22:00 +0530</pota:recordingDate>
             <itunes:duration>1576</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1074,7 +1148,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-09-30.mp3" type="audio/mpeg" length="42786057"/>
             <guid isPermaLink="false">4129E003-554A-491A-9E94-7F7F1674F752</guid>
             <link>https://www.podontheapex.com/episodes/2026-bahrain-gp-predictions</link>
-            <pubDate>Wed, 30 Sep 2026 19:45:00 +0530</pubDate>
+            <pubDate>Thu, 01 Oct 2026 14:40:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 30 Sep 2026 19:49:00 +0530</pota:recordingDate>
             <itunes:duration>1069</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1087,7 +1162,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-10-04.mp3" type="audio/mpeg" length="81568537"/>
             <guid isPermaLink="false">2BE644AB-C7F5-47F4-9F3B-D51096AA80C7</guid>
             <link>https://www.podontheapex.com/episodes/2026-bahrain-gp-review</link>
-            <pubDate>Sun, 04 Oct 2026 23:30:00 +0530</pubDate>
+            <pubDate>Mon, 05 Oct 2026 23:55:00 +0530</pubDate>
+            <pota:recordingDate>Sun, 04 Oct 2026 23:39:00 +0530</pota:recordingDate>
             <itunes:duration>2038</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1100,7 +1176,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-10-07.mp3" type="audio/mpeg" length="76366329"/>
             <guid isPermaLink="false">259E84EE-D74F-4A7D-A098-FE6B8896B8DB</guid>
             <link>https://www.podontheapex.com/episodes/2026-singapore-gp-predictions</link>
-            <pubDate>Wed, 07 Oct 2026 22:30:00 +0530</pubDate>
+            <pubDate>Thu, 08 Oct 2026 00:42:00 +0530</pubDate>
+            <pota:recordingDate>Wed, 07 Oct 2026 22:41:00 +0530</pota:recordingDate>
             <itunes:duration>1908</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
@@ -1113,7 +1190,8 @@
             <enclosure url="https://dts.podtrac.com/redirect.mp3/episodes.podontheapex.com/2026-12-14.mp3" type="audio/mpeg" length="70454989"/>
             <guid isPermaLink="false">3ACDD71D-3CA6-41DA-8720-A28F4F941344</guid>
             <link>https://www.podontheapex.com/episodes/vasseur-departs-ferrari</link>
-            <pubDate>Mon, 14 Dec 2026 21:45:00 +0530</pubDate>
+            <pubDate>Mon, 14 Dec 2026 23:08:00 +0530</pubDate>
+            <pota:recordingDate>Mon, 14 Dec 2026 21:45:00 +0530</pota:recordingDate>
             <itunes:duration>1761</itunes:duration>
             <itunes:explicit>false</itunes:explicit>
         </item>
